@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+      - develop
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run basic validation
+        run: |
+          echo "Checking repository files..."
+          test -f "API gate way question.txt"
+          test -f "1--Open k4 software.txt"
+          test -f "nav.html"
+          echo "All required files are present."
