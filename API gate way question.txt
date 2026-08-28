@@ -78,3 +78,6 @@ Here is a suitable lab/examination question for implementing three microservices
 * `GET http://localhost:8087/teachers` should return teacher information.
 * `GET http://localhost:8087/books` should return library/book information.
 
+User Login Feature
+The system allows users to securely log in using their credentials.
+
