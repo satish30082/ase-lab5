@@ -1,0 +1,80 @@
+Here is a suitable lab/examination question for implementing three microservices and integrating them through an API Gateway in Spring Tool Suite:
+
+# Question: Microservices Integration Using API Gateway
+
+**Develop a Spring Boot Microservices application in Spring Tool Suite (STS) consisting of three independent microservices: Student Service, Teacher Service, and Library Service. Integrate all three microservices using an API Gateway.**
+
+### Requirements
+
+1. **Student Microservice**
+
+   * Create a Spring Boot project named `Student-Service`.
+   * Create a REST API to manage student details.
+   * Implement the following endpoint:
+
+     * `GET /students` – Retrieve student details.
+   * Use a suitable port such as **8081**.
+
+2. **Teacher Microservice**
+
+   * Create a Spring Boot project named `Teacher-Service`.
+   * Create a REST API to manage teacher details.
+   * Implement the following endpoint:
+
+     * `GET /teachers` – Retrieve teacher details.
+   * Use a suitable port such as **8082**.
+
+3. **Library Microservice**
+
+   * Create a Spring Boot project named `Library-Service`.
+   * Create a REST API to manage library/book details.
+   * Implement the following endpoint:
+
+     * `GET /books` – Retrieve available books.
+   * Use a suitable port such as **8083**.
+
+4. **API Gateway**
+
+   * Create a separate Spring Boot project named `API-Gateway`.
+   * Configure the API Gateway to route requests to the three microservices.
+   * Use port **8087** for the API Gateway.
+   * Configure the following routes:
+
+   | Gateway URL                      | Destination Service |
+   | -------------------------------- | ------------------- |
+   | `http://localhost:8087/students` | Student Service     |
+   | `http://localhost:8087/teachers` | Teacher Service     |
+   | `http://localhost:8087/books`    | Library Service     |
+
+5. **Testing**
+
+   * Run all four Spring Boot applications simultaneously.
+   * Test the APIs using Postman or a web browser.
+   * Verify that requests sent to the API Gateway are correctly forwarded to the corresponding microservice.
+
+### Expected Architecture
+
+```text
+                    Client / Postman
+                           |
+                           v
+                  +------------------+
+                  |    API Gateway   |
+                  |     Port 8087    |
+                  +------------------+
+                    /       |       \
+                   /        |        \
+                  v         v         v
+          +----------+ +----------+ +----------+
+          | Student  | | Teacher  | | Library  |
+          | Service  | | Service  | | Service  |
+          |  :8081   | |  :8082   | |  :8083   |
+          +----------+ +----------+ +----------+
+```
+
+### Expected Output
+
+* `GET http://localhost:8087/students` should return student information.
+* `GET http://localhost:8087/teachers` should return teacher information.
+* `GET http://localhost:8087/books` should return library/book information.
+

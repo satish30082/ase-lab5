@@ -1,0 +1,12 @@
+1--Open k4 software
+2--go to project------new microvision project
+3--save your project(a folder created)
+3--in project window click on target-1 __ source group-1 ->right click->click on add files to the group.
+4--go to file ->new ->
+5--place your c code on the cmd window
+6--save the file with (.c) extension.
+7--add .c file to the source group at once.
+8--right click on target-1->go to target options ->in that go to output->click on create hex file -> go to linker -> click on first option
+9--click o build and check for errors it should be 0
+10--after the build click on the debug -> start or stop debugging
+11--press F5 in the keyboard or go to run in the tool bar
