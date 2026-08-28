@@ -80,4 +80,6 @@ Here is a suitable lab/examination question for implementing three microservices
 
 User Login Feature
 The system allows users to securely log in using their credentials.
+Hotfix 1.0.1
+Critical production issue fixed.
 
